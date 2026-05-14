@@ -1,0 +1,49 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:h2:mem:autoreel;DB_CLOSE_DELAY=-1
+    username: sa
+    password: 
+    driver-class-name: org.h2.Driver
+  
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+  
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.H2Dialect
+        format_sql: true
+  
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 50MB
+
+app:
+  jwt:
+    secret: autoreel-jwt-secret-key-must-be-at-least-256-bits-long-for-hs256
+    expiration-ms: 86400000  # 24 hours
+  
+  ai-service:
+    url: http://localhost:5000/generate
+  
+  upload:
+    path: uploads
+  
+  instagram:
+    client-id: mock-client-id
+    client-secret: mock-client-secret
+    redirect-uri: http://localhost:8080/api/social/instagram/callback
+
+logging:
+  level:
+    com.autoreel: DEBUG
+    org.springframework.security: DEBUG

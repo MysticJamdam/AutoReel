@@ -1,0 +1,137 @@
+.generate-page {
+    min-height: 100vh;
+    background: var(--bg);
+    padding: 2rem;
+}
+
+.generate-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.generate-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.generate-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+}
+
+.generate-subtitle {
+    color: var(--text-secondary);
+}
+
+.generating-card {
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.generating-animation {
+    margin-bottom: 2rem;
+}
+
+.generating-progress {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    max-width: 400px;
+    margin: 0 auto 1.5rem;
+}
+
+.progress-bar {
+    flex: 1;
+    height: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: var(--primary);
+    border-radius: 4px;
+    transition: width 0.3s ease;
+}
+
+.progress-text {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--primary);
+    min-width: 45px;
+}
+
+.generating-step {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+.preview-card {
+    padding: 0;
+    overflow: hidden;
+    background: black;
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 9/16;
+    max-height: 70vh;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.preview-video {
+    max-width: 100%;
+    max-height: 100%;
+    border-radius: 0;
+}
+
+.generate-actions {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.error-card {
+    padding: 3rem 2rem;
+    text-align: center;
+}
+
+.error-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.error-card h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+}
+
+.error-card p {
+    color: var(--text-secondary);
+    margin-bottom: 1.5rem;
+}
+
+@media (max-width: 640px) {
+    .generate-header {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .generate-actions {
+        flex-direction: column;
+    }
+
+    .generate-actions button {
+        width: 100%;
+    }
+}
